@@ -12,7 +12,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
+|   1 | Nguyễn Hữu Đăng | 2A202603300 | 208758193+huudang-de@users.noreply.github.com | 0–4 | Trưởng nhóm |
 |   2 | Vũ Hữu Hưng | 2A202603306 | hungdabc1234@gmail.com | 4–9          | Giữ guideline |
 |   3 | Nguyễn Văn Hùng | 2A202603295 | 83279489+hungnv0903@users.noreply.github.com | 9–15         | Giữ sổ ID |
 |   4 | Bạch Đăng Ngọc Tuấn    | 2A202603314  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
