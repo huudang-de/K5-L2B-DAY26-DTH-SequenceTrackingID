@@ -1,40 +1,30 @@
-# Báo cáo nhóm — Day 26
+# Báo cáo nhóm — Day 26 · DTH
 
 ## 1. Thông tin nhóm
 
-- Tên nhóm: ...
-- Số thành viên: ...
-- Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
+- **Nhóm:** DTH · L2B · 4 thành viên.
+- **Repo:** `K5-L2B-DAY26-DTH-SequenceTrackingID`.
+- **Phân đoạn:** STT 1 frame 0–4, STT 2 frame 4–9, STT 3 frame 9–15, STT 4 frame 15–24. Thông tin thành viên tại [TEAM.md](../../TEAM.md).
+- **Nguồn:** Các tệp cá nhân trong `nop_bai/` và backup nhóm `cvat/d26_nhom_backup.zip`.
 
-## 2. Quy trình phối hợp và hiệu chỉnh
+## 2. Phase 1 — cuboid và kiểm chéo
 
-Tóm tắt kết quả buổi hiệu chỉnh frame 0 và frame 12 (số điểm bất đồng ban đầu, các quy ước nhóm đã chốt trong `QUYET_DINH.md`).
+Sau các cập nhật Phase 1 của Hưng và Hùng, bốn tệp cá nhân tạo bản ghép `nop_bai/p1/nhom.json` gồm **268 cuboid trên 25 frame**. Các sửa đổi dựa trên quy tắc lớp, giới hạn 40 m, ghi nhận camera và quyết định ở `QUYET_DINH.md`; các bản gốc trong `goc/` được giữ nguyên.
 
-...
+Lần ghép cuối bằng `tools/ghep.py` không còn sai khác ở frame nối 4, 9, 15. Tại frame 15, hình học của STT 4 được dùng cho bảy cặp có cờ kích thước; ba cặp trong số đó cũng có cờ hướng. Hai Van của STT 1 ở khoảng cách tâm 41,5 m và 40,3 m tại frame 0–1 bị loại theo giới hạn 40 m. Chi tiết và quyết định được ghi trong [KIEM_CHEO.md](../../KIEM_CHEO.md).
 
-## 3. Số liệu bất đồng trước và sau xử lý
+## 3. Phase 2 — tracking và sổ ID
 
-Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép đầu tiên và sau khi cả nhóm sửa xong:
+Ghép bốn tệp bằng `tools/ghep.py --track` tạo **18 Track**, khớp **18 GID** trong `SO_ID.csv`, và không báo sai khác tại các frame nối. Xe tối màu được nối thành `gid=3` xuyên suốt; GID `14` được loại khỏi sổ vì trùng danh tính. Tại frame 15, STT 4 nhận các ID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 16`; GID `17` dành cho xe mới từ frame 18.
 
-| Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
-|---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | ... | ... | ... |
-| Phase 2 (`khac_biet_p2.csv`) | ... | ... | ... |
+Đây là kiểm tra nhất quán tự động giữa tệp cá nhân và sổ ID. Bản ghép cuối nằm ở `nop_bai/p2/nhom.json`. Cần mở trong CVAT để rà màu instance toàn chuỗi nếu quy trình nộp yêu cầu xác nhận trực quan.
 
-## 4. Ba ca khó nhất
+## 4. Đóng góp và nguồn hỗ trợ
 
-Nêu 3 trường hợp khó nhất nhóm gặp phải (ghi rõ frame, vật / `gid`, các ý kiến khác nhau, cách nhóm chốt và lý do):
+Phase 1 cá nhân có bằng chứng trong lịch sử Git. Các tệp Phase 2 của STT 3–4 và việc hợp nhất ID được AI hỗ trợ từ bản nháp có sẵn; báo cáo cá nhân phân biệt nội dung này với phần đã có trong commit. Không xem phần hỗ trợ là bằng chứng thành viên đã tự thao tác CVAT.
 
-1. ...
-2. ...
-3. ...
+## 5. Trạng thái
 
-## 5. Tổng hợp đóng góp
-
-Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEAM.md) và các tệp `report/team/<MSSV>_<HoTen>.md`.
-
-## 6. Nếu làm lại (đề xuất bổ sung guideline)
-
-Những quy ước nào nhóm thấy nên bổ sung vào `GUIDELINE.md` hoặc quy trình kiểm chéo để giảm sai lệch giữa các thành viên:
-
-...
+- Hai bản ghép Phase 1/2 đã được tạo trong cấu trúc `nop_bai/`.
+- Validator Phase 1 và Phase 2 cần đạt 0 lỗi/0 cảnh báo trước khi nộp.
+- Nhóm cần xác nhận trên CVAT các đoạn cần thiết, kiểm tra toàn chuỗi Phase 2 và thành viên rà lại báo cáo cá nhân trước khi nộp LMS.
