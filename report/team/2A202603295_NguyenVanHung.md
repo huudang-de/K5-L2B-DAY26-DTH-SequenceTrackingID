@@ -12,7 +12,7 @@
 
 - **Phase 1:** Bản gốc `nop_bai/p1/goc/3.json` có 118 Shape. Bản sau rà `nop_bai/p1/3.json` có 76 Shape; commit `050464b` thêm dữ liệu ban đầu, commit `2c4d065` ghi nhận sửa VW xanh lam/xe buýt. Bản gốc được giữ nguyên.
 - **Phase 2 đã commit:** `nop_bai/p2/3.json` có 14 Track; `nop_bai/p2/goc/3.json` là bản gốc. Hùng ghi nhận bàn giao các ID tiếp diễn ở frame 15, người mới từ frame 10 và vật mới đã cấp GID 20.
-- **Đối chiếu sổ ID:** GID 19 là người đi bộ đã có từ STT 2; giữ liên tục, đánh dấu khuất tại frame 9 và nối lại từ frame 10. Xe ở `(33.0, 3.6)` là VW Van tiếp diễn: GID 20 Car trong bản STT 3 được nối vào GID 4 Van; Track GID 4 của xe buýt bị loại theo quyết định lớp.
+- **Đối chiếu sổ ID:** GID 19 là người đi bộ đã có từ STT 2; giữ liên tục, đánh dấu khuất tại frame 9 và nối lại từ frame 10. Xe ở `(31.7, 6.1)` là xe tối màu tiếp diễn: GID 20 trong bản STT 3 được nối vào GID 3. Xe VW ở `(33.0, 3.6)` được sửa Car/GID 3 thành Van/GID 4; Track GID 4 cũ của xe buýt bị loại theo quyết định lớp.
 - **Bàn giao frame 15:** Tuan-Bach nhận 9 GID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 19`; GID 17 dành cho xe xuất hiện từ frame 18.
 - **Ghép sau kiểm chéo:** Bản Phase 2 nhóm có 17 Track, 17 GID và 0 sai khác tự động ở frame nối.
 

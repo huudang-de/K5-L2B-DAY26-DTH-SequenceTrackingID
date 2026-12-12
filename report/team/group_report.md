@@ -15,7 +15,7 @@ Lần ghép cuối bằng `tools/ghep.py` không còn sai khác ở frame nối 
 
 ## 3. Phase 2 — tracking và sổ ID
 
-Ghép bốn tệp bằng `tools/ghep.py --track` tạo **17 Track**, khớp **17 GID** trong `SO_ID.csv`, và không báo sai khác tại các frame nối. Xe tối màu được nối thành `gid=3`; VW xanh lam được sửa thành Van và nối thành `gid=4`. Người đi bộ `gid=19` được giữ liên tục qua frame 9 bị khuất đến frame 10–24. Tại frame 15, STT 4 nhận các ID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 19`; GID `17` dành cho xe mới từ frame 18.
+Ghép bốn tệp bằng `tools/ghep.py --track` tạo **17 Track**, khớp **17 GID** trong `SO_ID.csv`, và không báo sai khác tại các frame nối. Xe tối màu `(31.7, 6.1)` được nối thành `gid=3`; VW xanh lam `(33.0, 3.6)` được sửa thành Van và nối thành `gid=4`. Người đi bộ `gid=19` được giữ liên tục qua frame 9 bị khuất đến frame 10–24. Tại frame 15, STT 4 nhận các ID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 19`; GID `17` dành cho xe mới từ frame 18.
 
 Đây là kiểm tra nhất quán tự động giữa tệp cá nhân và sổ ID. Bản ghép cuối nằm ở `nop_bai/p2/nhom.json`. Cần mở trong CVAT để rà màu instance toàn chuỗi nếu quy trình nộp yêu cầu xác nhận trực quan.
 
