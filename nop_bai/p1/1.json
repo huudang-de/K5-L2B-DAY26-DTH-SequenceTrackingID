@@ -527,53 +527,6 @@
         "z_order": 0,
         "rotation": 0.0,
         "points": [
-          41.37958923986139,
-          3.212559258533199,
-          -0.6950364963503606,
-          0.0,
-          0.0,
-          3.039957329454179,
-          5.086350359899217,
-          1.8866423357664235,
-          1.8833576642335683,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "frame": 0,
-        "label": "Van",
-        "group": 0,
-        "source": "semi-auto",
-        "attributes": [
-          {
-            "name": "occlusion",
-            "value": "0"
-          },
-          {
-            "name": "truncated",
-            "value": "không"
-          },
-          {
-            "name": "uncertain",
-            "value": "không"
-          },
-          {
-            "name": "gid",
-            "value": ""
-          }
-        ]
-      },
-      {
-        "type": "cuboid",
-        "occluded": false,
-        "outside": false,
-        "z_order": 0,
-        "rotation": 0.0,
-        "points": [
           36.0,
           -5.29,
           -0.81,
@@ -1359,53 +1312,6 @@
           {
             "name": "uncertain",
             "value": "có"
-          },
-          {
-            "name": "gid",
-            "value": ""
-          }
-        ]
-      },
-      {
-        "type": "cuboid",
-        "occluded": false,
-        "outside": false,
-        "z_order": 0,
-        "rotation": 0.0,
-        "points": [
-          40.16458156422969,
-          3.3581228791902054,
-          -0.6950364963503679,
-          0.0,
-          0.0,
-          3.0684521748344884,
-          4.35,
-          1.9999270072992696,
-          1.8267153284671478,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "frame": 1,
-        "label": "Van",
-        "group": 0,
-        "source": "semi-auto",
-        "attributes": [
-          {
-            "name": "occlusion",
-            "value": "0"
-          },
-          {
-            "name": "truncated",
-            "value": "không"
-          },
-          {
-            "name": "uncertain",
-            "value": "không"
           },
           {
             "name": "gid",
