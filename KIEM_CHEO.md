@@ -1,7 +1,7 @@
 # Biên bản kiểm chéo
 
 | Phase | Người kiểm → chủ khúc | Frame | Vật | Vấn đề | Đã sửa |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 | P1 | STT 3 ↔ STT 4 | 15 | Car/Van (x=27.31, y=3.72 m, tâm STT 3) | Khác lớp: STT 3 Car, STT 4 Van | Chờ xác nhận CVAT |
 | P1 | STT 3 ↔ STT 4 | 15 | Pedestrian (x=24.44, y=8.85 m, tâm STT 3) | Lệch kích thước: L 0.90/0.55 m (63.5%) · Lệch hướng 90.0° | Chờ xác nhận CVAT |
 | P1 | STT 3 ↔ STT 4 | 15 | Pedestrian (x=31.12, y=-4.94 m, tâm STT 3) | Lệch kích thước: L 0.98/0.72 m (35.4%), H 1.75/1.43 m (22.6%) | Chờ xác nhận CVAT |
@@ -18,6 +18,9 @@
 | P1 | STT 3 ↔ STT 4 | 15 | Pedestrian (x=16.65, y=-6.37 m) | Chỉ STT 3 có box khớp ở vị trí này theo phép ghép tâm. Ứng viên đối chiếu với nhóm người STT 4 báo không thấy trên camera RGB. | Đã bỏ box trong task29.v2.zip |
 | P1 | STT 3 ↔ STT 4 | 15 | Pedestrian (x=16.80, y=-4.97 m) | Chỉ STT 3 có box khớp ở vị trí này theo phép ghép tâm. Ứng viên đối chiếu với nhóm người STT 4 báo không thấy trên camera RGB. | Đã bỏ box trong task29.v2.zip |
 | P1 | STT 3 ↔ STT 4 | 15 | Van (x=38.32, y=0.37 m) | Chỉ STT 3 có box khớp ở vị trí này theo phép ghép tâm. Ứng viên đối chiếu với xe lớn chỉ thấy phần đuôi, có thể là xe buýt hoặc xe tải theo STT 4. | Chờ STT 3 đối chiếu |
+| P1 | STT 2 (Vũ Hữu Hưng) → STT 3 (Nguyễn Văn Hùng) | 9–15 | Xe VW xanh lam làn trái `(33.0, 3.6)` → `(27.3, 3.7)` | Gán nhầm lớp `Car`; đúng là `Van` (khớp STT 1, STT 2, STT 4 và quyết định #2 trong `QUYET_DINH.md`). | Chờ STT 3 sửa |
+| P1 | STT 2 (Vũ Hữu Hưng) → STT 3 (Nguyễn Văn Hùng) | 9–15 | Xe buýt công cộng giữa đường `(33.2, 0.2)` → `(38.3, 0.4)` | Gán lớp `Van` (`uncertain=có`, dài ~6,6 m); trên ảnh camera là xe buýt công cộng nằm ngoài 5 lớp của Guideline (STT 1, 2, 4 đều không gán) → cần xóa theo quyết định #7. | Chờ STT 3 sửa |
+| P1 | STT 1 / đối chiếu gối 4 & 9 → STT 2 (Vũ Hữu Hưng) | 4–9 | 4 `Pedestrian` phía sau xe (`x < 0`), 7 vật thiếu phía trước, 3 `Pedestrian` rời khung ở frame 9, kích thước `Van` & `Pedestrian` tại frame gối | Đã xóa 4 khối `x < 0` không thấy trên camera; bổ sung đủ 7 vật phía trước trên frame 4–9; bỏ 3 `Pedestrian` đã rời mép phải camera ở frame 9 khớp với `task29.v2.zip`; chỉnh kích thước đạt ≤ 15% (frame 4: 0 bất đồng; frame 9: chỉ còn 2 lỗi lớp/xe buýt phía STT 3). | Đã sửa (`nop_bai/p1/2.json`, giữ nguyên `goc/2.json`) |
 
 ### Đối chiếu hình học P1 · Frame 15
 
