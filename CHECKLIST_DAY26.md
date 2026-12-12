@@ -26,14 +26,14 @@ Các khoảng frame gồm cả hai đầu, theo số frame trong CVAT. Mỗi ng�
 Các mục dưới đây tách tệp Phase 1 đã có commit khỏi các tệp Phase 2 hoàn thiện tại workspace. Phase 2 được AI hỗ trợ ghép; dấu tích ghi nhận sản phẩm đã hoàn tất trong repo, không khẳng định thành viên tự thao tác CVAT.
 
 - [x] STT 2 `hungvu208` · Bản gốc Phase 1 có **99 cuboid**; bản sau kiểm chéo `2.json` có **114 cuboid**. Phase 2 có 16 Track.
-- [x] STT 3 `hungnv0903` · Bản gốc Phase 1 có **118 cuboid**; bản sau kiểm chéo `3.json` có **76 cuboid**. Phase 2 có 15 Track.
+- [x] STT 3 `hungnv0903` · Bản gốc Phase 1 có **118 cuboid**; bản sau kiểm chéo `3.json` có **76 cuboid**. Phase 2 đã commit 14 Track; sau đối chiếu còn 13 Track trong khúc.
 - [x] STT 4 `Tuan-Bach` · Phase 1 có **64 cuboid**. Phase 2 có 10 Track.
 - [x] So khớp frame gối **4, 9 và 15**; xử lý **49 phát hiện ban đầu** theo biên bản. Lần ghép cuối có **0 sai khác tự động**.
-- [x] Cập nhật [sổ ID cả chuỗi](SO_ID.csv) với **18 `gid`** và đối chiếu với bản ghép Phase 2.
+- [x] Cập nhật [sổ ID cả chuỗi](SO_ID.csv) với **17 `gid`** và đối chiếu với bản ghép Phase 2; giữ GID 19 qua frame 9 bị khuất.
 - [x] Tạo dữ liệu cho Đăng (STT 1) ở frame 0–4. Bản gốc có **79 cuboid**, sau QC còn **77**; Phase 2 có 16 Track.
 - [x] Viết ghi chú kỹ thuật cho cả bốn phần và ghi rõ nguồn do AI tạo.
 - [x] Ghép Phase 1 từ bốn tệp: `nop_bai/p1/nhom.json` có **268 cuboid / 25 frame** và 0 sai khác tự động tại frame 4, 9, 15.
-- [x] Ghép Phase 2 từ bốn tệp: `nop_bai/p2/nhom.json` có **18 Track**, khớp 18 GID, 0 sai khác tự động.
+- [x] Ghép Phase 2 từ bốn tệp: `nop_bai/p2/nhom.json` có **17 Track**, khớp 17 GID, 0 sai khác tự động.
 - [x] Hoàn thiện [báo cáo kỹ thuật nhóm](report/team/group_report.md) với kết quả ghép Phase 1/2 và giới hạn kiểm tra.
 - [x] Điền báo cáo nhóm tại đường dẫn nộp chính thức `report/team/group_report.md`.
 - [x] Tạo báo cáo cá nhân theo tên chính thức cho Đăng tại `report/team/2A202603300_NguyenHuuDang.md`.
@@ -58,7 +58,7 @@ Thay `☐` bằng `☑` khi hoàn tất.
 | Trước kiểm chéo Phase 1 | Xuất `nop_bai/p1/<STT>.json`, chép nguyên vẹn sang `nop_bai/p1/goc/<STT>.json`. | ☑ | ☑ | ☑ | ☑ |
 | 110–130 | Kiểm chéo theo bảng phân công. Ghi frame, vật, lỗi và trạng thái vào `KIEM_CHEO.md`; bản sau kiểm tra được cập nhật ngoài `goc/`. | ☑ | ☑ | ☑ | ☑ |
 | 140–200 | Ghép đủ bốn tệp Phase 1 thành `nop_bai/p1/nhom.json` (**268 cuboid**). Nạp lại vào CVAT task `P2` vẫn cần thực hiện. | ☑ | ☑ | ☑ | ☑ |
-| 140–200 | Hoàn thiện Phase 2, nối vật theo `gid`, đánh dấu Outside/Occluded và ghép nhóm. Bản ghép có **18 Track**; rà màu **Color by → Instance** toàn chuỗi trong CVAT vẫn cần xác nhận. | ☑ | ☑ | ☑ | ☑ |
+| 140–200 | Hoàn thiện Phase 2, nối vật theo `gid`, đánh dấu Outside/Occluded và ghép nhóm. Bản ghép có **17 Track**; rà màu **Color by → Instance** toàn chuỗi trong CVAT vẫn cần xác nhận. | ☑ | ☑ | ☑ | ☑ |
 | Trước kiểm chéo Phase 2 | Xuất `nop_bai/p2/<STT>.json`, chép nguyên vẹn sang `nop_bai/p2/goc/<STT>.json`. Sau kiểm chéo, chỉ xuất lại tệp ngoài `goc/`. | ☑ | ☑ | ☑ | ☑ |
 | 225–240 | Hoàn thành `report/team/<MSSV>_<HoTen>.md` với phần việc đã làm và dẫn hai bản gốc cá nhân. | ☑ | ☑ | ☑ | ☑ |
 | 225–240 | Kiểm tra fork mở được trong cửa sổ ẩn danh. Tự nộp URL fork lên LMS bằng tài khoản cá nhân. | ☐ | ☐ | ☐ | ☐ |
@@ -91,7 +91,7 @@ Hạn LMS mặc định theo GMT+7: ca sáng trước 23h59 cùng ngày, ca chi�
 ## 4. `Tuan-Bach` — frame 15–24
 
 - [x] **110–130** · Cập nhật `KIEM_CHEO.md` cho ba frame gối; quyết định sửa kích thước/hướng frame 15 và QC frame 0–4 được ghi rõ.
-- [x] **140–200** · Nhận 9 GID tiếp diễn ở **frame 15**, giữ ID xe xuyên đoạn thành `gid=3`, cấp `gid=17` cho xe mới từ frame 18 và cập nhật `SO_ID.csv`.
+- [x] **140–200** · Nhận 9 GID tiếp diễn ở **frame 15** (`2, 3, 4, 6, 7, 12, 13, 15, 19`), giữ ID xe xuyên đoạn và cập nhật `SO_ID.csv`; `gid=17` là xe mới từ frame 18.
 - [x] **200–225** · Hoàn thiện dữ liệu tracking, bàn giao GID frame 15 và ghép nhóm. Việc mở bản ghép trong CVAT, bật **Color by → Instance** và tua đủ 25 frame vẫn cần xác nhận.
 - [x] **225–240** · Cập nhật `report/team/group_report.md` với kết quả Phase 1/2, quy tắc quyết định và giới hạn kiểm tra.
 

@@ -15,7 +15,7 @@ Lần ghép cuối bằng `tools/ghep.py` không còn sai khác ở frame nối 
 
 ## 3. Phase 2 — tracking và sổ ID
 
-Ghép bốn tệp bằng `tools/ghep.py --track` tạo **18 Track**, khớp **18 GID** trong `SO_ID.csv`, và không báo sai khác tại các frame nối. Xe tối màu được nối thành `gid=3` xuyên suốt; GID `14` được loại khỏi sổ vì trùng danh tính. Tại frame 15, STT 4 nhận các ID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 16`; GID `17` dành cho xe mới từ frame 18.
+Ghép bốn tệp bằng `tools/ghep.py --track` tạo **17 Track**, khớp **17 GID** trong `SO_ID.csv`, và không báo sai khác tại các frame nối. Xe tối màu được nối thành `gid=3`; VW xanh lam được sửa thành Van và nối thành `gid=4`. Người đi bộ `gid=19` được giữ liên tục qua frame 9 bị khuất đến frame 10–24. Tại frame 15, STT 4 nhận các ID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 19`; GID `17` dành cho xe mới từ frame 18.
 
 Đây là kiểm tra nhất quán tự động giữa tệp cá nhân và sổ ID. Bản ghép cuối nằm ở `nop_bai/p2/nhom.json`. Cần mở trong CVAT để rà màu instance toàn chuỗi nếu quy trình nộp yêu cầu xác nhận trực quan.
 
@@ -26,5 +26,5 @@ Phase 1 cá nhân có bằng chứng trong lịch sử Git. Các tệp Phase 2 c
 ## 5. Trạng thái
 
 - Hai bản ghép Phase 1/2 đã được tạo trong cấu trúc `nop_bai/`.
-- Validator Phase 1 và Phase 2 cần đạt 0 lỗi/0 cảnh báo trước khi nộp.
+- Validator Phase 1 và Phase 2 đã đạt **0 lỗi, 0 cảnh báo**.
 - Nhóm cần xác nhận trên CVAT các đoạn cần thiết, kiểm tra toàn chuỗi Phase 2 và thành viên rà lại báo cáo cá nhân trước khi nộp LMS.

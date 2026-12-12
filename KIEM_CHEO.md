@@ -16,12 +16,13 @@ Việc dùng geometry STT 4 tại frame 15 theo các cặp đã đối chiếu v
 
 | Điểm kiểm tra | Quyết định |
 | --- | --- |
-| Frame 9, `gid=19` | Đánh dấu Outside vì khúc STT 3 không còn đối tượng tương ứng trong bản Phase 1 đã rà. |
-| Xe tối màu, `gid=3` / `gid=14` | Nối thành một xe liên tục theo vị trí và chuỗi frame; giữ `gid=3` từ frame 0–24, loại GID trùng `14` khỏi sổ. |
+| Frame 9, `gid=19` | Giữ ID người đi bộ đã có từ đầu chuỗi; đánh dấu Occluded tại frame 9 để nối với STT 3 từ frame 10. |
+| Xe VW xanh lam, `gid=20` / `gid=4` | Bản STT 3 gán nhầm Car và GID 20 cho xe ở `(33.0, 3.6)`. Đổi thành Van, nối vào `gid=4` của STT 2/STT 4; bỏ Track `gid=4` của xe buýt bị loại theo quyết định #7. |
+| Xe tối màu, `gid=3` | Nối liên tục từ STT 2 qua STT 3 và STT 4 theo vị trí; giữ `gid=3` xuyên đến frame 24. |
 | Frame 9, pedestrian `gid=7, 13, 15` | Dùng geometry của STT 2, chủ khúc tại frame 9, cho bản STT 3 sau kiểm chéo. |
-| Frame 15 bàn giao sang STT 4 | ID tiếp diễn: `2, 3, 4, 6, 7, 12, 13, 15, 16`; cấp `gid=17` cho xe mới từ frame 18. |
+| Frame 15 bàn giao sang STT 4 | ID tiếp diễn: `2, 3, 4, 6, 7, 12, 13, 15, 19`; cấp `gid=17` cho xe mới từ frame 18. Dùng geometry STT 3 cho các khối STT 4 ở frame 15 đã rà. |
 
-Ghép bốn bản Phase 2 tạo **18 Track**, khớp **18 dòng GID** trong `SO_ID.csv`, và báo **0 sai khác tự động**. File cuối là `nop_bai/p2/nhom.json`.
+Ghép bốn bản Phase 2 tạo **17 Track**, khớp **17 dòng GID** trong `SO_ID.csv`, và báo **0 sai khác tự động**. GID 19 tiếp diễn qua frame 9 bị khuất; xe tại `(33.0, 3.6)` đã được nối thành Van `gid=4`. File cuối là `nop_bai/p2/nhom.json`.
 
 ## Giới hạn
 

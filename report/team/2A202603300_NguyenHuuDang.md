@@ -18,7 +18,7 @@ Tôi phụ trách khúc frame 0–4 và vai trò trưởng nhóm. Các tệp STT
 - **Hiệu chỉnh frame 0 và 12:** chưa có ghi nhận các thành viên tự gán và đối chiếu độc lập.
 - **Phase 1:** bản gốc `nop_bai/p1/goc/1.json` có 79 cuboid; sau QC bỏ hai Van vượt 40 m, `nop_bai/p1/1.json` còn 77. Bản ghép nhóm có 268 cuboid trên 25 frame và 0 sai khác tự động ở frame nối.
 - **Kiểm chéo và ghép:** ban đầu có 49 phát hiện ở frame 4, 9 và 15. Nhóm đã ghi và áp dụng quyết định trong `KIEM_CHEO.md`; phần ghép hình học được AI hỗ trợ. Cần rà toàn chuỗi trong CVAT trước khi xác nhận chất lượng cuối.
-- **Phase 2:** tệp STT 1 có 16 Track. Sau khi hoàn thiện dữ liệu STT 2–4 và thống nhất GID, bản ghép nhóm có 18 Track, khớp 18 dòng trong `SO_ID.csv`, không có sai khác tự động tại frame nối.
+- **Phase 2:** tệp STT 1 có 16 Track. Sau khi hoàn thiện dữ liệu STT 2–4 và thống nhất GID, bản ghép nhóm có 17 Track, khớp 17 dòng trong `SO_ID.csv`, không có sai khác tự động tại frame nối.
 
 ## 4. Bằng chứng
 

@@ -1,6 +1,6 @@
 # Báo cáo cá nhân — Nguyễn Văn Hùng · `2A202603295`
 
-> Bản tổng hợp từ commit và tệp hiện có trong repo. Phase 2 được AI hỗ trợ hoàn thiện từ bản nháp local; thành viên cần xác nhận trước khi nộp.
+> Bản tổng hợp từ các commit của thành viên và lần đối chiếu nhóm. Các chỉnh sửa Phase 2 sau handoff được AI hỗ trợ; thành viên cần xác nhận trước khi nộp.
 
 ## 1. Thông tin thành viên
 
@@ -10,18 +10,18 @@
 
 ## 2. Đóng góp có bằng chứng
 
-- **Phase 1:** Bản gốc `nop_bai/p1/goc/3.json` có 118 Shape. Bản sau rà `nop_bai/p1/3.json` có 76 Shape; commit `050464b` thêm dữ liệu ban đầu, commit `2c4d065` ghi nhận sửa Van/xe buýt. Tệp gốc được giữ nguyên.
-- **Kiểm chéo frame 15:** Đã bỏ các box không thấy trên camera, sửa lớp VW xanh lam thành Van, loại xe buýt ngoài guideline; ở bảy cặp còn sai kích thước, bản sau rà dùng kích thước/hướng của STT 4. Bản ghép Phase 1 cuối có 268 cuboid và 0 sai khác tự động.
-- **Phase 2:** `nop_bai/p2/3.json` có 15 Track; `nop_bai/p2/goc/3.json` giữ bản gốc. Bản sau rà dùng hình học frame 9 của chủ khúc trước cho GID `7, 13, 15`, loại một Car không khớp và nối xe tối màu vào `gid=3`.
-- **Sổ ID:** `SO_ID.csv` có 18 GID sau khi gộp danh tính xe tối màu. Tại frame 15, bàn giao 9 ID tiếp diễn cho STT 4: `2, 3, 4, 6, 7, 12, 13, 15, 16`.
-- **Ghép Phase 2:** Bốn đoạn tạo 18 Track, không có sai khác tự động ở frame nối.
+- **Phase 1:** Bản gốc `nop_bai/p1/goc/3.json` có 118 Shape. Bản sau rà `nop_bai/p1/3.json` có 76 Shape; commit `050464b` thêm dữ liệu ban đầu, commit `2c4d065` ghi nhận sửa VW xanh lam/xe buýt. Bản gốc được giữ nguyên.
+- **Phase 2 đã commit:** `nop_bai/p2/3.json` có 14 Track; `nop_bai/p2/goc/3.json` là bản gốc. Hùng ghi nhận bàn giao các ID tiếp diễn ở frame 15, người mới từ frame 10 và vật mới đã cấp GID 20.
+- **Đối chiếu sổ ID:** GID 19 là người đi bộ đã có từ STT 2; giữ liên tục, đánh dấu khuất tại frame 9 và nối lại từ frame 10. Xe ở `(33.0, 3.6)` là VW Van tiếp diễn: GID 20 Car trong bản STT 3 được nối vào GID 4 Van; Track GID 4 của xe buýt bị loại theo quyết định lớp.
+- **Bàn giao frame 15:** Tuan-Bach nhận 9 GID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 19`; GID 17 dành cho xe xuất hiện từ frame 18.
+- **Ghép sau kiểm chéo:** Bản Phase 2 nhóm có 17 Track, 17 GID và 0 sai khác tự động ở frame nối.
 
 ## 3. Bằng chứng
 
 - Phase 1: `nop_bai/p1/3.json`, `nop_bai/p1/goc/3.json`
 - Phase 2: `nop_bai/p2/3.json`, `nop_bai/p2/goc/3.json`
-- GID/kiểm chéo: `SO_ID.csv`, `KIEM_CHEO.md`
+- GID và biên bản: `SO_ID.csv`, `KIEM_CHEO.md`
 
 ## 4. Giới hạn và xác nhận
 
-Các thay đổi Phase 2 và việc đối chiếu hình học được AI hỗ trợ từ dữ liệu đã có. Báo cáo không khẳng định thành viên tự thao tác các bước này trong CVAT. Nhóm vẫn nên tua toàn chuỗi trên CVAT và thành viên xác nhận nội dung trước khi nộp.
+Các cập nhật sau handoff được AI hỗ trợ từ dữ liệu đã commit. Báo cáo không khẳng định thành viên tự thực hiện các chỉnh sửa này trong CVAT. Nhóm cần rà lại track màu instance trên CVAT và thành viên xác nhận báo cáo trước khi nộp.
