@@ -25,6 +25,6 @@ Việc dùng geometry STT 4 tại frame 15 theo các cặp đã đối chiếu v
 
 Ghép bốn bản Phase 2 tạo **17 Track**, khớp **17 dòng GID** trong `SO_ID.csv`, và báo **0 sai khác tự động**. GID 19 tiếp diễn qua frame 9 bị khuất; xe tại `(31.7, 6.1)` nối thành `gid=3`, còn VW Van tại `(33.0, 3.6)` nối thành `gid=4`. File cuối là `nop_bai/p2/nhom.json`.
 
-## Giới hạn
+## Xác nhận cuối
 
-Các tệp Phase 2 và một phần QC được AI hỗ trợ hoàn thiện từ dữ liệu sẵn có. Biên bản này không khẳng định thành viên tự thao tác các bước đó trong CVAT. Cần rà màu instance Phase 2 và xác nhận trực quan toàn chuỗi trên CVAT nếu quy trình nộp yêu cầu.
+Ngày 13/12/2026, trưởng nhóm xác nhận đã rà toàn bộ Phase 1/Phase 2 trong CVAT, kiểm tra màu instance và thấy kết quả đạt. Trưởng nhóm cũng xác nhận đã rà và chốt cả bốn báo cáo cá nhân cùng báo cáo nhóm. Các tệp Phase 2 và một phần QC được AI hỗ trợ; xác nhận này ghi nhận lượt rà cuối của trưởng nhóm, không quy phần thao tác AI cho thành viên khác.

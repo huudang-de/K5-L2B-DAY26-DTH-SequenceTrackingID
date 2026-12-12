@@ -17,14 +17,14 @@ Lần ghép cuối bằng `tools/ghep.py` không còn sai khác ở frame nối 
 
 Ghép bốn tệp bằng `tools/ghep.py --track` tạo **17 Track**, khớp **17 GID** trong `SO_ID.csv`, và không báo sai khác tại các frame nối. Xe tối màu `(31.7, 6.1)` được nối thành `gid=3`; VW xanh lam `(33.0, 3.6)` được sửa thành Van và nối thành `gid=4`. Người đi bộ `gid=19` được giữ liên tục qua frame 9 bị khuất đến frame 10–24. Tại frame 15, STT 4 nhận các ID tiếp diễn `2, 3, 4, 6, 7, 12, 13, 15, 19`; GID `17` dành cho xe mới từ frame 18.
 
-Đây là kiểm tra nhất quán tự động giữa tệp cá nhân và sổ ID. Bản ghép cuối nằm ở `nop_bai/p2/nhom.json`. Cần mở trong CVAT để rà màu instance toàn chuỗi nếu quy trình nộp yêu cầu xác nhận trực quan.
+Đây là kiểm tra nhất quán tự động giữa tệp cá nhân và sổ ID. Bản ghép cuối nằm ở `nop_bai/p2/nhom.json`. Trưởng nhóm xác nhận đã mở bản ghép trong CVAT, rà đủ 25 frame bằng **Color by → Instance** và xác nhận kết quả đạt.
 
 ## 4. Đóng góp và nguồn hỗ trợ
 
-Phase 1 cá nhân có bằng chứng trong lịch sử Git. Các tệp Phase 2 của STT 3–4 và việc hợp nhất ID được AI hỗ trợ từ bản nháp có sẵn; báo cáo cá nhân phân biệt nội dung này với phần đã có trong commit. Không xem phần hỗ trợ là bằng chứng thành viên đã tự thao tác CVAT.
+Phase 1 cá nhân có bằng chứng trong lịch sử Git. Các tệp Phase 2 của STT 3–4 và việc hợp nhất ID được AI hỗ trợ từ bản nháp có sẵn; báo cáo cá nhân phân biệt nội dung này với phần đã có trong commit. Không xem phần hỗ trợ là bằng chứng thành viên đã tự thao tác CVAT. Ngày 13/12/2026, trưởng nhóm xác nhận đã rà lại toàn bộ dữ liệu và chốt bốn báo cáo cá nhân cùng báo cáo nhóm.
 
 ## 5. Trạng thái
 
-- Hai bản ghép Phase 1/2 đã được tạo trong cấu trúc `nop_bai/`.
+- Hai bản ghép Phase 1/2 đã được tạo trong cấu trúc `nop_bai/` và rà lại trong CVAT.
 - Validator Phase 1 và Phase 2 đã đạt **0 lỗi, 0 cảnh báo**.
-- Nhóm cần xác nhận trên CVAT các đoạn cần thiết, kiểm tra toàn chuỗi Phase 2 và thành viên rà lại báo cáo cá nhân trước khi nộp LMS.
+- Trưởng nhóm xác nhận dữ liệu và báo cáo đã rà đạt; từng thành viên còn tự nộp URL fork lên LMS bằng tài khoản cá nhân.

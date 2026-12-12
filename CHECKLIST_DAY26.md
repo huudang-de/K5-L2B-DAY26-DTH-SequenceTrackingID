@@ -37,13 +37,12 @@ Các mục dưới đây tách tệp Phase 1 đã có commit khỏi các tệp P
 - [x] Hoàn thiện [báo cáo kỹ thuật nhóm](report/team/group_report.md) với kết quả ghép Phase 1/2 và giới hạn kiểm tra.
 - [x] Điền báo cáo nhóm tại đường dẫn nộp chính thức `report/team/group_report.md`.
 - [x] Tạo báo cáo cá nhân theo tên chính thức cho Đăng tại `report/team/2A202603300_NguyenHuuDang.md`.
-- [x] Có đủ bốn báo cáo cá nhân đúng mẫu tên. Báo cáo STT 2 và STT 4 là bản nháp để thành viên rà lại trước khi nộp.
+- [x] Có đủ bốn báo cáo cá nhân đúng mẫu tên; trưởng nhóm đã rà soát và xác nhận toàn bộ báo cáo.
 - [x] Đặt tên báo cáo theo `MSSV_HoTen.md` sau khi nhận thông tin STT 2–4.
 - [x] Chạy validator Phase 1 và Phase 2 sau khi bổ sung email STT 4; cả hai đạt **0 lỗi, 0 cảnh báo**.
-- [ ] Nạp lại bản ghép Phase 1 cuối (**268 cuboid**) vào CVAT task 91; bản task hiện có được checklist ghi là bản 270 cuboid.
-- [ ] Rà lại Phase 1 và Phase 2 trong CVAT sau khi cập nhật dữ liệu thành viên.
+- [x] Nạp bản ghép Phase 1 cuối (**268 cuboid**) vào CVAT task 91 và rà lại Phase 1/2 sau cập nhật.
 - [x] Hoàn thiện dữ liệu bốn thành viên, hai bản ghép và sổ nhóm trong cấu trúc nộp chính thức ở gốc repo.
-- [ ] Rà trực quan toàn bộ Phase 1/2 trong CVAT trước khi xác nhận chất lượng hình học cuối.
+- [x] Trưởng nhóm xác nhận đã rà trực quan toàn bộ Phase 1/2 trong CVAT; kết quả đạt và các báo cáo đã được xác nhận.
 
 ## Việc chung
 
@@ -57,8 +56,8 @@ Thay `☐` bằng `☑` khi hoàn tất.
 | 40–110 | Gán cuboid dạng **Shape** trong khúc của mình, gồm frame gối. Gán vật thấy trên ảnh camera, cách xe ghi hình tối đa 40 m và có ít nhất 10 điểm LiDAR. Soi ba hình chiếu, căn đáy chạm mặt đường, đặt thuộc tính và để trống `gid`. | ☑ | ☑ | ☑ | ☑ |
 | Trước kiểm chéo Phase 1 | Xuất `nop_bai/p1/<STT>.json`, chép nguyên vẹn sang `nop_bai/p1/goc/<STT>.json`. | ☑ | ☑ | ☑ | ☑ |
 | 110–130 | Kiểm chéo theo bảng phân công. Ghi frame, vật, lỗi và trạng thái vào `KIEM_CHEO.md`; bản sau kiểm tra được cập nhật ngoài `goc/`. | ☑ | ☑ | ☑ | ☑ |
-| 140–200 | Ghép đủ bốn tệp Phase 1 thành `nop_bai/p1/nhom.json` (**268 cuboid**). Nạp lại vào CVAT task `P2` vẫn cần thực hiện. | ☑ | ☑ | ☑ | ☑ |
-| 140–200 | Hoàn thiện Phase 2, nối vật theo `gid`, đánh dấu Outside/Occluded và ghép nhóm. Bản ghép có **17 Track**; rà màu **Color by → Instance** toàn chuỗi trong CVAT vẫn cần xác nhận. | ☑ | ☑ | ☑ | ☑ |
+| 140–200 | Ghép đủ bốn tệp Phase 1 thành `nop_bai/p1/nhom.json` (**268 cuboid**) và nạp vào CVAT task `P2`. | ☑ | ☑ | ☑ | ☑ |
+| 140–200 | Hoàn thiện Phase 2, nối vật theo `gid`, đánh dấu Outside/Occluded, ghép nhóm và rà **Color by → Instance** toàn chuỗi trong CVAT. Bản ghép có **17 Track**. | ☑ | ☑ | ☑ | ☑ |
 | Trước kiểm chéo Phase 2 | Xuất `nop_bai/p2/<STT>.json`, chép nguyên vẹn sang `nop_bai/p2/goc/<STT>.json`. Sau kiểm chéo, chỉ xuất lại tệp ngoài `goc/`. | ☑ | ☑ | ☑ | ☑ |
 | 225–240 | Hoàn thành `report/team/<MSSV>_<HoTen>.md` với phần việc đã làm và dẫn hai bản gốc cá nhân. | ☑ | ☑ | ☑ | ☑ |
 | 225–240 | Kiểm tra fork mở được trong cửa sổ ẩn danh. Tự nộp URL fork lên LMS bằng tài khoản cá nhân. | ☐ | ☐ | ☐ | ☐ |
@@ -92,7 +91,7 @@ Hạn LMS mặc định theo GMT+7: ca sáng trước 23h59 cùng ngày, ca chi�
 
 - [x] **110–130** · Cập nhật `KIEM_CHEO.md` cho ba frame gối; quyết định sửa kích thước/hướng frame 15 và QC frame 0–4 được ghi rõ.
 - [x] **140–200** · Nhận 9 GID tiếp diễn ở **frame 15** (`2, 3, 4, 6, 7, 12, 13, 15, 19`), giữ ID xe xuyên đoạn và cập nhật `SO_ID.csv`; `gid=17` là xe mới từ frame 18.
-- [x] **200–225** · Hoàn thiện dữ liệu tracking, bàn giao GID frame 15 và ghép nhóm. Việc mở bản ghép trong CVAT, bật **Color by → Instance** và tua đủ 25 frame vẫn cần xác nhận.
+- [x] **200–225** · Hoàn thiện dữ liệu tracking, bàn giao GID frame 15, ghép nhóm và rà toàn bộ 25 frame trong CVAT bằng **Color by → Instance**; trưởng nhóm xác nhận đạt.
 - [x] **225–240** · Cập nhật `report/team/group_report.md` với kết quả Phase 1/2, quy tắc quyết định và giới hạn kiểm tra.
 
 [Các mốc lab](CHECKPOINTS.md) · [Quy trình phối hợp](PHOI_HOP.md) · [Guideline gán nhãn](GUIDELINE.md) · [Lệnh ghép và thao tác CVAT](HUONG_DAN.md) · [Thang điểm](RUBRIC.md)

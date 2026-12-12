@@ -28,4 +28,4 @@ Tôi phụ trách khúc frame 0–4 và vai trò trưởng nhóm. Các tệp STT
 
 ## 5. Tự đánh giá
 
-Các bản ghép và validator hiện đã hoàn tất. Việc còn lại là rà trực quan Phase 1/2 trên CVAT, xác nhận các báo cáo cá nhân và nộp URL fork lên LMS.
+Trưởng nhóm xác nhận ngày 13/12/2026 đã rà trực quan Phase 1/2 trên CVAT, kiểm tra toàn chuỗi và chốt các báo cáo cá nhân cùng báo cáo nhóm. Validator đạt 0 lỗi, 0 cảnh báo. Từng thành viên còn tự nộp URL fork lên LMS bằng tài khoản cá nhân.

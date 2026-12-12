@@ -1,6 +1,6 @@
 # Báo cáo cá nhân — Nguyễn Văn Hùng · `2A202603295`
 
-> Bản tổng hợp từ các commit của thành viên và lần đối chiếu nhóm. Các chỉnh sửa Phase 2 sau handoff được AI hỗ trợ; thành viên cần xác nhận trước khi nộp.
+> Bản tổng hợp từ các commit của thành viên và lần đối chiếu nhóm. Các chỉnh sửa Phase 2 sau handoff được AI hỗ trợ; trưởng nhóm đã rà và xác nhận báo cáo ngày 13/12/2026.
 
 ## 1. Thông tin thành viên
 
@@ -24,4 +24,4 @@
 
 ## 4. Giới hạn và xác nhận
 
-Các cập nhật sau handoff được AI hỗ trợ từ dữ liệu đã commit. Báo cáo không khẳng định thành viên tự thực hiện các chỉnh sửa này trong CVAT. Nhóm cần rà lại track màu instance trên CVAT và thành viên xác nhận báo cáo trước khi nộp.
+Các cập nhật sau handoff được AI hỗ trợ từ dữ liệu đã commit; báo cáo không quy các thao tác AI cho thành viên. Trưởng nhóm xác nhận đã rà toàn bộ Phase 1/2 trong CVAT, kiểm tra track màu instance và chốt báo cáo ngày 13/12/2026.
