@@ -23,6 +23,7 @@
 | P1 | STT 1 / đối chiếu gối 4 & 9 → STT 2 (Vũ Hữu Hưng) | 4–9 | 4 `Pedestrian` phía sau xe (`x < 0`), 7 vật thiếu phía trước, 3 `Pedestrian` rời khung ở frame 9, kích thước `Van` & `Pedestrian` tại frame gối | Đã xóa 4 khối `x < 0` không thấy trên camera; bổ sung đủ 7 vật phía trước trên frame 4–9; bỏ 3 `Pedestrian` đã rời mép phải camera ở frame 9 khớp với `task29.v2.zip`; chỉnh kích thước đạt ≤ 15% (frame 4: 0 bất đồng; frame 9: chỉ còn 2 lỗi lớp/xe buýt phía STT 3). | Đã sửa (`nop_bai/p1/2.json`, giữ nguyên `goc/2.json`) |
 | P1 | STT 4 → STT 1 | 0–4 | Các cuboid trong task 59, job 56 | STT 4 đã rà trực quan trong CVAT và báo các nhãn đều phù hợp. | Đã rà trực quan |
 | P1 | STT 4 → STT 1 | 0–1 | Van ở rìa phạm vi | Kiểm tra tọa độ trong 1.json: tâm box cách gốc XY 41,5 m ở frame 0 và 40,3 m ở frame 1. | Chờ đối chiếu cách đo phạm vi 40 m |
+| P2 | STT 3 → STT 4 | 15 | gid 2, 3, 4, 6, 7, 12, 13, 15, 19, 20 | Bàn giao các Track còn hiện diện ở frame 15; chờ STT 4 xác nhận đối chiếu và tiếp nối. | Chờ xác nhận CVAT |
 
 ### Đối chiếu hình học P1 · Frame 15
 
