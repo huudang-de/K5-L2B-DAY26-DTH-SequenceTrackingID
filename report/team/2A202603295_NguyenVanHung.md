@@ -21,7 +21,7 @@
 - **Hiệu chỉnh frame 0 và 12:** Chưa ghi nhận kết quả cụ thể trong repo; phần này cần được cập nhật sau khi thống nhất với nhóm.
 - **Phase 1 (cuboid):** Phụ trách khúc frame 9-15 và đã có bản sau sửa `nop_bai/p1/3.json` cùng bản gốc `nop_bai/p1/goc/3.json`. Bản sau sửa hiện có 83 Shape trên frame 9-15; bản gốc giữ 118 Shape.
 - **Kiểm chéo & sửa lỗi:** Đã ghi các bất đồng frame 15 và kết quả đối chiếu trong `KIEM_CHEO.md`. Đã loại khỏi bản sửa 5 Pedestrian, 1 Car và 1 Cyclist không được camera xác nhận. Vẫn còn chờ xác nhận một xe lớn có thể là Van/Truck và các bất đồng kích thước, hướng, lớp cần đối chiếu thêm.
-- **Phase 2 (tracking & `gid`):** Chưa có `nop_bai/p2/3.json`, bản gốc `nop_bai/p2/goc/3.json` hoặc dữ liệu `gid` trong `SO_ID.csv`; cần hoàn thành tracking trong CVAT trước phút 225-240.
+- **Phase 2 (tracking & `gid`):** Đã có bản tracking khúc 9-15 tại `nop_bai/p2/3.json` và bản gốc `nop_bai/p2/goc/3.json`. Đã kiểm tra 14 Track và điền 14 dòng `gid` vào `SO_ID.csv`, gồm nhận `gid` tiếp nối ở frame 9, `gid 19` xuất hiện ở frame 10 và `gid 20` cấp cho vật mới. Vẫn cần đối chiếu bản ghép và bàn giao vật/`gid` tiếp nối tại frame 15 cho STT 4.
 
 ## 4. Bằng chứng
 
