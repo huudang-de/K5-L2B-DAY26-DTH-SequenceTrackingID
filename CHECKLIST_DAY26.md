@@ -51,8 +51,8 @@ Thay `☐` bằng `☑` khi hoàn tất.
 | Mốc | Việc cần làm | 1 | 2 | 3 | 4 |
 | --- | --- | :-: | :-: | :-: | :-: |
 | 0–20 | Gửi họ tên, MSSV và email cho trưởng nhóm. Clone fork nhóm qua HTTPS. | ☑ | ☑ | ☑ | ☑ |
-| 0–20 | Mở CVAT local, khôi phục `cvat/d26_nhom_backup.zip` thành task `P1`. Kiểm tra đủ frame 0–24, point cloud, ảnh camera, 5 lớp và chưa có cuboid. Máy Đăng đã khôi phục thành công trên 2.83.0. | ☑ | ☐ | ☐ | ☐ |
-| 20–40 | Tự gán cả frame **0 và 12**. So số vật, lớp, kích thước và hướng với cả nhóm. | ☐ | ☐ | ☐ | ☐ |
+| 0–20 | Mở CVAT local, khôi phục `cvat/d26_nhom_backup.zip` thành task `P1`. Kiểm tra đủ frame 0–24, point cloud, ảnh camera, 5 lớp và chưa có cuboid. Máy Đăng đã khôi phục thành công trên 2.83.0. | ☑ | ☑ | ☐ | ☐ |
+| 20–40 | Tự gán cả frame **0 và 12**. So số vật, lớp, kích thước và hướng với cả nhóm. | ☐ | ☑ | ☐ | ☐ |
 | 40–110 | Gán cuboid dạng **Shape** trong khúc của mình, gồm frame gối. Gán vật thấy trên ảnh camera, cách xe ghi hình tối đa 40 m và có ít nhất 10 điểm LiDAR. Soi ba hình chiếu, căn đáy chạm mặt đường, đặt thuộc tính và để trống `gid`. | ☑ | ☑ | ☑ | ☑ |
 | Trước kiểm chéo Phase 1 | Xuất `nop_bai/p1/<STT>.json`, chép nguyên vẹn sang `nop_bai/p1/goc/<STT>.json`. | ☑ | ☑ | ☑ | ☑ |
 | 110–130 | Kiểm chéo theo bảng phân công. Ghi frame, vật, lỗi và trạng thái vào `KIEM_CHEO.md`; bản sau kiểm tra được cập nhật ngoài `goc/`. | ☑ | ☑ | ☑ | ☑ |
